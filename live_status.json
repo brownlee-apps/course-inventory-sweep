@@ -1,6 +1,6 @@
 {
  "source": "Jotform, Course Inventory Sweep Submission form",
- "changed": "2026-12-01T04:59:26Z",
+ "changed": "2026-12-01T23:40:27Z",
  "courses": {
   "ALHT102": {
    "status": "complete",
@@ -22,10 +22,20 @@
    "submitted": "2026-11-30",
    "id": "ALHT203_Updated_20261130_153146"
   },
+  "ALHT207": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "ALHT207_Confirmed_20261201_144851"
+  },
   "ALHT209": {
    "status": "banner",
    "submitted": "2026-10-30",
    "id": "ALHT209_Updated_20261030_103904"
+  },
+  "ALHT210": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "ALHT210_Updated_20261201_150450"
   },
   "ALHT211": {
    "status": "banner",
@@ -132,13 +142,43 @@
    "submitted": "2026-11-10",
    "id": "ASLS102_Confirmed_20261110_092841"
   },
+  "BADM102": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "BADM102_Confirmed_20261201_123802"
+  },
+  "BADM108": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "BADM108_Updated_20261201_130541"
+  },
+  "BADM110": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "BADM110_Retired_20261201_140422"
+  },
+  "BADM201": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "BADM201_Updated_20261201_135903"
+  },
+  "BADM202": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "BADM202_Updated_20261201_141335"
+  },
+  "BADM203": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "BADM203_Updated_20261201_141946"
+  },
   "CJUS101": {
    "status": "banner",
    "submitted": "2026-11-23",
    "id": "CJUS101_Updated_20261123_111323"
   },
   "CJUS172": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-23",
    "id": "CJUS172_Confirmed_20261123_110549"
   },
@@ -157,18 +197,23 @@
    "submitted": "2026-11-23",
    "id": "CJUS204_Updated_20261123_111651"
   },
+  "CJUS211": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CJUS211_Updated_20261201_105529"
+  },
   "CJUS232": {
    "status": "banner",
    "submitted": "2026-11-23",
    "id": "CJUS232_Confirmed_20261123_113717"
   },
   "CJUS240": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-23",
    "id": "CJUS240_Confirmed_20261123_113936"
   },
   "CJUS250": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-23",
    "id": "CJUS250_Updated_20261123_114302"
   },
@@ -178,14 +223,69 @@
    "id": "CJUS271_Confirmed_20261117_100041"
   },
   "CJUS274": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-30",
    "id": "CJUS274_Updated_20261130_083629"
   },
   "CJUS276": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-30",
    "id": "CJUS276_Confirmed_20261130_083943"
+  },
+  "CJUS278": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CJUS278_Confirmed_20261201_090622"
+  },
+  "CJUS290": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CJUS290_Confirmed_20261201_090801"
+  },
+  "CJUS291": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CJUS291_Confirmed_20261201_091029"
+  },
+  "CJUS292": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CJUS292_Confirmed_20261201_091146"
+  },
+  "CJUS293": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CJUS293_Confirmed_20261201_091332"
+  },
+  "CJUS294": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CJUS294_Updated_20261201_091609"
+  },
+  "CJUS295": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CJUS295_Updated_20261201_093350"
+  },
+  "CJUS296": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CJUS296_Confirmed_20261201_093743"
+  },
+  "CJUS297": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CJUS297_Confirmed_20261201_094619"
+  },
+  "CJUS298": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CJUS298_Confirmed_20261201_094831"
+  },
+  "CJUS299": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CJUS299_Updated_20261201_095040"
   },
   "COMM170": {
    "status": "complete",
@@ -198,9 +298,14 @@
    "id": "COMM203_Updated_20261109_161517"
   },
   "COSM111": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-23",
    "id": "COSM111_Confirmed_20261123_111630"
+  },
+  "CTEC101": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CTEC101_Updated_20261201_121925"
   },
   "CTEC107": {
    "status": "dean",
@@ -216,6 +321,16 @@
    "status": "dean",
    "submitted": "2026-11-24",
    "id": "CTEC110_Updated_20261124_101350"
+  },
+  "CTEC112": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CTEC112_Updated_20261201_123659"
+  },
+  "CTEC114": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CTEC114_Updated_20261201_123308"
   },
   "CTEC118": {
    "status": "dean",
@@ -251,6 +366,16 @@
    "status": "dean",
    "submitted": "2026-11-24",
    "id": "CTEC155_Updated_20261124_105133"
+  },
+  "CTEC165": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CTEC165_Updated_20261201_134542"
+  },
+  "CTEC170": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "CTEC170_Updated_20261201_140311"
   },
   "CTEC172": {
    "status": "dean",
@@ -323,72 +448,72 @@
    "id": "CTEC299_Updated_20261124_110442"
   },
   "CULA100": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-24",
    "id": "CULA100_Confirmed_20261124_160018"
   },
   "CULA110": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-24",
    "id": "CULA110_Confirmed_20261124_155724"
   },
   "CULA115": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-24",
    "id": "CULA115_Confirmed_20261124_155831"
   },
   "CULA120": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-24",
    "id": "CULA120_Confirmed_20261124_155841"
   },
   "CULA125": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-24",
    "id": "CULA125_Confirmed_20261124_160207"
   },
   "CULA130": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-24",
    "id": "CULA130_Confirmed_20261124_160245"
   },
   "CULA140": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-24",
    "id": "CULA140_Confirmed_20261124_160321"
   },
   "CULA150": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-24",
    "id": "CULA150_Confirmed_20261124_160348"
   },
   "CULA160": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-24",
    "id": "CULA160_Updated_20261124_160417"
   },
   "CULA170": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-24",
    "id": "CULA170_Confirmed_20261124_160446"
   },
   "CULA180": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-24",
    "id": "CULA180_Confirmed_20261124_160511"
   },
   "CULA200": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-24",
    "id": "CULA200_Confirmed_20261124_160539"
   },
   "CULA210": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-24",
    "id": "CULA210_Confirmed_20261124_160606"
   },
   "CULA217": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-24",
    "id": "CULA217_Updated_20261124_160630"
   },
@@ -437,6 +562,26 @@
    "submitted": "2026-11-30",
    "id": "FRSC140_Updated_20261130_150702"
   },
+  "FRSC150": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "FRSC150_Updated_20261201_132712"
+  },
+  "FRSC200": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "FRSC200_Updated_20261201_144501"
+  },
+  "FRSC210": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "FRSC210_Updated_20261201_151212"
+  },
+  "FRSC220": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "FRSC220_Updated_20261201_162153"
+  },
   "FYSE100": {
    "status": "banner",
    "submitted": "2026-11-11",
@@ -458,42 +603,42 @@
    "id": "GPHY105_Updated_20261112_094637"
   },
   "HCM201": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-30",
    "id": "HCM201_Updated_20261130_130322"
   },
   "HCM202": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-30",
    "id": "HCM202_Updated_20261130_120229"
   },
   "HCM203": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-30",
    "id": "HCM203_Updated_20261130_121914"
   },
   "HCM205": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-30",
    "id": "HCM205_Updated_20261130_122751"
   },
   "HCM226": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-30",
    "id": "HCM226_Updated_20261130_123552"
   },
   "HCM250": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-30",
    "id": "HCM250_Updated_20261130_124325"
   },
   "HCM290": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-30",
    "id": "HCM290_Updated_20261130_124908"
   },
   "HCM299": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-11-30",
    "id": "HCM299_Updated_20261130_125550"
   },
@@ -516,6 +661,11 @@
    "status": "degreeworks",
    "submitted": "2026-11-13",
    "id": "MUSC121_Retired_20261113_104522"
+  },
+  "OGPT228": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "OGPT228_Updated_20261201_144716"
   },
   "OGPT260": {
    "status": "dean",
@@ -578,19 +728,29 @@
    "id": "PSYC290_Updated_20261113_104409"
   },
   "PSYC299": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-16",
    "id": "PSYC299_Confirmed_20261116_140500"
   },
   "PTAP200": {
    "status": "dean",
-   "submitted": "2026-11-30",
-   "id": "PTAP200_Updated_20261130_160832"
+   "submitted": "2026-12-01",
+   "id": "PTAP200_Updated_20261201_113101"
   },
   "PTAP201": {
    "status": "dean",
-   "submitted": "2026-11-30",
-   "id": "PTAP201_Updated_20261130_154821"
+   "submitted": "2026-12-01",
+   "id": "PTAP201_Updated_20261201_115358"
+  },
+  "PTAP202": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "PTAP202_Confirmed_20261201_113926"
+  },
+  "PTAP203": {
+   "status": "dean",
+   "submitted": "2026-12-01",
+   "id": "PTAP203_Updated_20261201_114745"
   },
   "RLGN201": {
    "status": "complete",
@@ -613,7 +773,7 @@
    "id": "SLGY201_Updated_20261116_140912"
   },
   "SLGY202": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-16",
    "id": "SLGY202_Updated_20261116_141250"
   },
@@ -663,52 +823,52 @@
    "id": "THTR113_Updated_20261113_124558"
   },
   "THTR114": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR114_Retired_20261120_080301"
   },
   "THTR116": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR116_Confirmed_20261120_082438"
   },
   "THTR120": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR120_Confirmed_20261120_083823"
   },
   "THTR131": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR131_Confirmed_20261120_084823"
   },
   "THTR153": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR153_Updated_20261120_105659"
   },
   "THTR154": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR154_Updated_20261120_110709"
   },
   "THTR156": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR156_Updated_20261120_124210"
   },
   "THTR157": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR157_Confirmed_20261120_125120"
   },
   "THTR158": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR158_Confirmed_20261120_125912"
   },
   "THTR159": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR159_Updated_20261120_130941"
   },
@@ -718,62 +878,62 @@
    "id": "THTR211_Updated_20261120_132325"
   },
   "THTR212": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR212_Confirmed_20261120_133751"
   },
   "THTR213": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR213_Retired_20261120_134258"
   },
   "THTR214": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR214_Confirmed_20261120_135942"
   },
   "THTR215": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR215_Confirmed_20261120_135520"
   },
   "THTR216": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR216_Retired_20261120_141250"
   },
   "THTR220": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR220_Updated_20261120_142014"
   },
   "THTR221": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR221_Confirmed_20261120_142736"
   },
   "THTR232": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR232_Updated_20261120_143512"
   },
   "THTR255": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR255_Confirmed_20261120_143901"
   },
   "THTR256": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR256_Confirmed_20261120_144716"
   },
   "THTR257": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR257_Confirmed_20261120_145009"
   },
   "THTR260": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-11-20",
    "id": "THTR260_Confirmed_20261120_145317"
   },
