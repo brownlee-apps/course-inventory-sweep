@@ -1,6 +1,6 @@
 {
  "source": "Jotform, Course Inventory Sweep Submission form",
- "changed": "2026-12-02T18:33:16Z",
+ "changed": "2026-12-03T19:55:56Z",
  "courses": {
   "ACCT205": {
    "status": "dean",
@@ -11,6 +11,26 @@
    "status": "dean",
    "submitted": "2026-12-01",
    "id": "ACCT206_Updated_20261201_210905"
+  },
+  "ACCT210": {
+   "status": "dean",
+   "submitted": "2026-12-03",
+   "id": "ACCT210_Updated_20261203_025546"
+  },
+  "ACCT212": {
+   "status": "dean",
+   "submitted": "2026-12-03",
+   "id": "ACCT212_Updated_20261203_030126"
+  },
+  "ACCT218": {
+   "status": "dean",
+   "submitted": "2026-12-03",
+   "id": "ACCT218_Updated_20261203_030528"
+  },
+  "ACCT231": {
+   "status": "dean",
+   "submitted": "2026-12-03",
+   "id": "ACCT231_Retired_20261203_030750"
   },
   "ALHT102": {
    "status": "complete",
@@ -278,7 +298,7 @@
    "id": "CJUS204_Updated_20261123_111651"
   },
   "CJUS211": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-01",
    "id": "CJUS211_Updated_20261201_105529"
   },
@@ -404,13 +424,13 @@
   },
   "CTEC112": {
    "status": "dean",
-   "submitted": "2026-12-01",
-   "id": "CTEC112_Updated_20261201_123659"
+   "submitted": "2026-12-02",
+   "id": "CTEC112_Updated_20261202_162639"
   },
   "CTEC114": {
    "status": "dean",
-   "submitted": "2026-12-01",
-   "id": "CTEC114_Updated_20261201_123308"
+   "submitted": "2026-12-02",
+   "id": "CTEC114_Updated_20261202_162356"
   },
   "CTEC118": {
    "status": "dean",
@@ -454,8 +474,8 @@
   },
   "CTEC170": {
    "status": "dean",
-   "submitted": "2026-12-01",
-   "id": "CTEC170_Updated_20261201_140311"
+   "submitted": "2026-12-03",
+   "id": "CTEC170_Updated_20261203_133615"
   },
   "CTEC172": {
    "status": "dean",
@@ -747,6 +767,56 @@
    "submitted": "2026-11-13",
    "id": "MUSC121_Retired_20261113_104522"
   },
+  "OGPT131": {
+   "status": "dean",
+   "submitted": "2026-12-03",
+   "id": "OGPT131_Confirmed_20261203_132659"
+  },
+  "OGPT153": {
+   "status": "dean",
+   "submitted": "2026-12-03",
+   "id": "OGPT153_Confirmed_20261203_122634"
+  },
+  "OGPT203": {
+   "status": "dean",
+   "submitted": "2026-12-03",
+   "id": "OGPT203_Updated_20261203_122308"
+  },
+  "OGPT207": {
+   "status": "dean",
+   "submitted": "2026-12-03",
+   "id": "OGPT207_Confirmed_20261203_120855"
+  },
+  "OGPT210": {
+   "status": "dean",
+   "submitted": "2026-12-03",
+   "id": "OGPT210_Updated_20261203_120634"
+  },
+  "OGPT217": {
+   "status": "dean",
+   "submitted": "2026-12-03",
+   "id": "OGPT217_Confirmed_20261203_115416"
+  },
+  "OGPT221": {
+   "status": "dean",
+   "submitted": "2026-12-03",
+   "id": "OGPT221_Confirmed_20261203_114344"
+  },
+  "OGPT225": {
+   "status": "dean",
+   "submitted": "2026-12-03",
+   "id": "OGPT225_Confirmed_20261203_113429"
+  },
+  "OGPT226": {
+   "status": "dean",
+   "submitted": "2026-12-03",
+   "id": "OGPT226_Confirmed_20261203_113047"
+  },
+  "OGPT227": {
+   "status": "dean",
+   "submitted": "2026-12-03",
+   "id": "OGPT227_Updated_20261203_111823"
+  },
   "OGPT228": {
    "status": "dean",
    "submitted": "2026-12-01",
@@ -818,7 +888,7 @@
    "id": "PSYC299_Confirmed_20261116_140500"
   },
   "PTAP200": {
-   "status": "dean",
+   "status": "returned",
    "submitted": "2026-12-01",
    "id": "PTAP200_Updated_20261201_113101"
   },
@@ -828,7 +898,7 @@
    "id": "PTAP201_Updated_20261201_115358"
   },
   "PTAP202": {
-   "status": "dean",
+   "status": "returned",
    "submitted": "2026-12-01",
    "id": "PTAP202_Confirmed_20261201_113926"
   },
