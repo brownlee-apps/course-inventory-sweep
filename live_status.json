@@ -1,6 +1,6 @@
 {
  "source": "Jotform, Course Inventory Sweep Submission form",
- "changed": "2026-12-04T19:10:09Z",
+ "changed": "2026-12-05T01:51:28Z",
  "courses": {
   "ACCT205": {
    "status": "dean",
@@ -196,6 +196,11 @@
    "status": "dean",
    "submitted": "2026-12-01",
    "id": "BADM112_Retired_20261201_212917"
+  },
+  "BADM113": {
+   "status": "dean",
+   "submitted": "2026-12-04",
+   "id": "BADM113_Updated_20261204_174011"
   },
   "BADM115": {
    "status": "dean",
@@ -507,6 +512,21 @@
    "submitted": "2026-11-30",
    "id": "CTEC118_Confirmed_20261130_153914"
   },
+  "CTEC125": {
+   "status": "dean",
+   "submitted": "2026-12-04",
+   "id": "CTEC125_Confirmed_20261204_142449"
+  },
+  "CTEC126": {
+   "status": "dean",
+   "submitted": "2026-12-04",
+   "id": "CTEC126_Confirmed_20261204_143746"
+  },
+  "CTEC127": {
+   "status": "dean",
+   "submitted": "2026-12-04",
+   "id": "CTEC127_Confirmed_20261204_143836"
+  },
   "CTEC130": {
    "status": "dean",
    "submitted": "2026-11-19",
@@ -767,6 +787,16 @@
    "submitted": "2026-12-03",
    "id": "FRSC240_Updated_20261203_173508"
   },
+  "FRSC260": {
+   "status": "dean",
+   "submitted": "2026-12-04",
+   "id": "FRSC260_Updated_20261204_151054"
+  },
+  "FRSC270": {
+   "status": "dean",
+   "submitted": "2026-12-04",
+   "id": "FRSC270_Updated_20261204_160340"
+  },
   "FYSE100": {
    "status": "banner",
    "submitted": "2026-11-11",
@@ -1016,6 +1046,11 @@
    "status": "catalog",
    "submitted": "2026-11-16",
    "id": "SLGY202_Updated_20261116_141250"
+  },
+  "SONO200": {
+   "status": "dean",
+   "submitted": "2026-12-04",
+   "id": "SONO200_Updated_20261204_144634"
   },
   "SPCH110": {
    "status": "complete",
