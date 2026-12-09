@@ -1,6 +1,6 @@
 {
  "source": "Jotform, Course Inventory Sweep Submission form",
- "changed": "2026-12-08T17:03:45Z",
+ "changed": "2026-12-09T02:30:30Z",
  "courses": {
   "ACCT205": {
    "status": "dean",
@@ -478,7 +478,7 @@
    "id": "COMM108_Retired_20261207_125506"
   },
   "COMM109": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-07",
    "id": "COMM109_Updated_20261207_151637"
   },
@@ -503,12 +503,12 @@
    "id": "COMM135_Retired_20261207_134243"
   },
   "COMM153": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-07",
    "id": "COMM153_Confirmed_20261207_152443"
   },
   "COMM162": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-07",
    "id": "COMM162_Updated_20261207_153508"
   },
@@ -533,12 +533,12 @@
    "id": "COMM213_Retired_20261207_135625"
   },
   "COMM215": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-07",
    "id": "COMM215_Confirmed_20261207_154010"
   },
   "COMM225": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-07",
    "id": "COMM225_Updated_20261207_154445"
   },
@@ -558,7 +558,7 @@
    "id": "COMM283_Updated_20261207_155825"
   },
   "COMM290": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-07",
    "id": "COMM290_Updated_20261207_150738"
   },
@@ -1283,12 +1283,12 @@
    "id": "MATH252_Updated_20261207_152220"
   },
   "MUSC100": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-07",
    "id": "MUSC100_Updated_20261207_152552"
   },
   "MUSC101": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-07",
    "id": "MUSC101_Updated_20261207_153239"
   },
@@ -1298,12 +1298,12 @@
    "id": "MUSC102_Retired_20261113_103720"
   },
   "MUSC107": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-07",
    "id": "MUSC107_Retired_20261207_154010"
   },
   "MUSC109": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-07",
    "id": "MUSC109_Retired_20261207_154433"
   },
@@ -1326,6 +1326,86 @@
    "status": "catalog",
    "submitted": "2026-11-13",
    "id": "MUSC121_Retired_20261113_104522"
+  },
+  "OCTA200": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "OCTA200_Updated_20261208_132331"
+  },
+  "OCTA201": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "OCTA201_Updated_20261208_131844"
+  },
+  "OCTA203": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "OCTA203_Updated_20261208_131755"
+  },
+  "OCTA204": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "OCTA204_Updated_20261208_131702"
+  },
+  "OCTA205": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "OCTA205_Updated_20261208_131551"
+  },
+  "OCTA206": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "OCTA206_Updated_20261208_131453"
+  },
+  "OCTA208": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "OCTA208_Updated_20261208_131328"
+  },
+  "OCTA210": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "OCTA210_Updated_20261208_131131"
+  },
+  "OCTA213": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "OCTA213_Updated_20261208_132649"
+  },
+  "OCTA214": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "OCTA214_Updated_20261208_133503"
+  },
+  "OCTA215": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "OCTA215_Updated_20261208_133312"
+  },
+  "OCTA216": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "OCTA216_Updated_20261208_133656"
+  },
+  "OCTA217": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "OCTA217_Updated_20261208_133928"
+  },
+  "OCTA218": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "OCTA218_Updated_20261208_134100"
+  },
+  "OCTA220": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "OCTA220_Updated_20261208_134457"
+  },
+  "OCTA221": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "OCTA221_Updated_20261208_134849"
   },
   "OGPT101": {
    "status": "dean",
@@ -1544,8 +1624,8 @@
   },
   "PTAP206": {
    "status": "dean",
-   "submitted": "2026-12-07",
-   "id": "PTAP206_Updated_20261207_133401"
+   "submitted": "2026-12-08",
+   "id": "PTAP206_Updated_20261208_121609"
   },
   "PTAP212": {
    "status": "dean",
@@ -1567,10 +1647,20 @@
    "submitted": "2026-12-08",
    "id": "PTAP215_Updated_20261208_103540"
   },
+  "PTAP216": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "PTAP216_Updated_20261208_115849"
+  },
   "PTAP217": {
    "status": "dean",
    "submitted": "2026-12-08",
    "id": "PTAP217_Updated_20261208_110148"
+  },
+  "PTAP226": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "PTAP226_Updated_20261208_121100"
   },
   "RLGN201": {
    "status": "complete",
@@ -1586,6 +1676,16 @@
    "status": "complete",
    "submitted": "2026-10-30",
    "id": "RLGN203_Updated_20261030_141608"
+  },
+  "RSTH202": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "RSTH202_Updated_20261208_124624"
+  },
+  "RSTH203": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "RSTH203_Updated_20261208_133325"
   },
   "SCI101": {
    "status": "dean",
@@ -1707,6 +1807,16 @@
    "submitted": "2026-12-08",
    "id": "SONO218_Confirmed_20261208_104000"
   },
+  "SONO219": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "SONO219_Updated_20261208_143945"
+  },
+  "SONO220": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "SONO220_Updated_20261208_111102"
+  },
   "SPAN101": {
    "status": "dean",
    "submitted": "2026-12-08",
@@ -1767,6 +1877,16 @@
    "submitted": "2026-12-08",
    "id": "STEC120_Updated_20261208_104236"
   },
+  "STEC121": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "STEC121_Updated_20261208_111929"
+  },
+  "STEC122": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "STEC122_Updated_20261208_115834"
+  },
   "TEED101": {
    "status": "dean",
    "submitted": "2026-12-07",
@@ -1786,6 +1906,11 @@
    "status": "dean",
    "submitted": "2026-11-05",
    "id": "TEED103_Confirmed_20261105_124426"
+  },
+  "TEED140": {
+   "status": "dean",
+   "submitted": "2026-12-08",
+   "id": "TEED140_Retired_20261208_122114"
   },
   "TEED150": {
    "status": "dean",
