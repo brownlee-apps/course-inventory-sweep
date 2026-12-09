@@ -1,6 +1,6 @@
 {
  "source": "Jotform, Course Inventory Sweep Submission form",
- "changed": "2026-12-09T02:30:30Z",
+ "changed": "2026-12-09T15:23:00Z",
  "courses": {
   "ACCT205": {
    "status": "dean",
@@ -218,7 +218,7 @@
    "id": "BADM112_Retired_20261201_212917"
   },
   "BADM113": {
-   "status": "dean",
+   "status": "returned",
    "submitted": "2026-12-04",
    "id": "BADM113_Updated_20261204_174011"
   },
@@ -608,17 +608,17 @@
    "id": "COSM131_Confirmed_20261204_113811"
   },
   "COSM132": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-08",
    "id": "COSM132_Confirmed_20261208_080146"
   },
   "COSM141": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-08",
    "id": "COSM141_Confirmed_20261208_080622"
   },
   "COSM142": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-08",
    "id": "COSM142_Confirmed_20261208_080844"
   },
@@ -633,17 +633,17 @@
    "id": "COSM251_Confirmed_20261204_115339"
   },
   "COSM252": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-08",
    "id": "COSM252_Confirmed_20261208_081215"
   },
   "COSM253": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-08",
    "id": "COSM253_Confirmed_20261208_081523"
   },
   "COSM254": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-08",
    "id": "COSM254_Confirmed_20261208_081738"
   },
@@ -652,13 +652,23 @@
    "submitted": "2026-12-01",
    "id": "CTEC101_Updated_20261201_121925"
   },
+  "CTEC102": {
+   "status": "banner",
+   "submitted": "2026-12-09",
+   "id": "CTEC102_Updated_20261209_083719"
+  },
+  "CTEC104": {
+   "status": "banner",
+   "submitted": "2026-12-09",
+   "id": "CTEC104_Updated_20261209_083949"
+  },
   "CTEC107": {
-   "status": "dean",
+   "status": "returned",
    "submitted": "2026-11-30",
    "id": "CTEC107_Confirmed_20261130_153407"
   },
   "CTEC108": {
-   "status": "dean",
+   "status": "returned",
    "submitted": "2026-11-30",
    "id": "CTEC108_Confirmed_20261130_153746"
   },
@@ -678,7 +688,7 @@
    "id": "CTEC114_Updated_20261202_162356"
   },
   "CTEC118": {
-   "status": "dean",
+   "status": "returned",
    "submitted": "2026-11-30",
    "id": "CTEC118_Confirmed_20261130_153914"
   },
@@ -698,29 +708,39 @@
    "id": "CTEC127_Confirmed_20261204_143836"
   },
   "CTEC130": {
-   "status": "returned",
-   "submitted": "2026-11-19",
-   "id": "CTEC130_Updated_20261119_103451"
+   "status": "banner",
+   "submitted": "2026-12-09",
+   "id": "CTEC130_Updated_20261209_085013"
   },
   "CTEC144": {
-   "status": "dean",
+   "status": "returned",
    "submitted": "2026-11-30",
    "id": "CTEC144_Confirmed_20261130_154016"
   },
   "CTEC145": {
-   "status": "dean",
+   "status": "returned",
    "submitted": "2026-11-30",
    "id": "CTEC145_Confirmed_20261130_154117"
   },
   "CTEC146": {
-   "status": "dean",
+   "status": "returned",
    "submitted": "2026-11-30",
    "id": "CTEC146_Confirmed_20261130_154201"
   },
   "CTEC147": {
-   "status": "dean",
+   "status": "returned",
    "submitted": "2026-11-30",
    "id": "CTEC147_Confirmed_20261130_154251"
+  },
+  "CTEC149": {
+   "status": "banner",
+   "submitted": "2026-12-09",
+   "id": "CTEC149_Updated_20261209_084845"
+  },
+  "CTEC151": {
+   "status": "banner",
+   "submitted": "2026-12-09",
+   "id": "CTEC151_Updated_20261209_084753"
   },
   "CTEC155": {
    "status": "banner",
@@ -757,10 +777,30 @@
    "submitted": "2026-12-04",
    "id": "CTEC220_Updated_20261204_122202"
   },
+  "CTEC235": {
+   "status": "banner",
+   "submitted": "2026-12-09",
+   "id": "CTEC235_Updated_20261209_084634"
+  },
   "CTEC240": {
-   "status": "dean",
+   "status": "returned",
    "submitted": "2026-11-30",
    "id": "CTEC240_Updated_20261130_154558"
+  },
+  "CTEC243": {
+   "status": "banner",
+   "submitted": "2026-12-09",
+   "id": "CTEC243_Updated_20261209_084532"
+  },
+  "CTEC250": {
+   "status": "banner",
+   "submitted": "2026-12-09",
+   "id": "CTEC250_Updated_20261209_084436"
+  },
+  "CTEC251": {
+   "status": "banner",
+   "submitted": "2026-12-09",
+   "id": "CTEC251_Updated_20261209_084344"
   },
   "CTEC255": {
    "status": "banner",
@@ -777,13 +817,28 @@
    "submitted": "2026-12-04",
    "id": "CTEC257_Updated_20261204_121034"
   },
+  "CTEC259": {
+   "status": "banner",
+   "submitted": "2026-12-09",
+   "id": "CTEC259_Updated_20261209_084256"
+  },
+  "CTEC260": {
+   "status": "banner",
+   "submitted": "2026-12-09",
+   "id": "CTEC260_Updated_20261209_084159"
+  },
   "CTEC263": {
    "status": "banner",
    "submitted": "2026-12-03",
    "id": "CTEC263_Updated_20261203_141338"
   },
-  "CTEC274": {
+  "CTEC270": {
    "status": "dean",
+   "submitted": "2026-12-09",
+   "id": "CTEC270_Updated_20261209_085126"
+  },
+  "CTEC274": {
+   "status": "returned",
    "submitted": "2026-11-30",
    "id": "CTEC274_Updated_20261130_154348"
   },
@@ -793,12 +848,12 @@
    "id": "CTEC279_Updated_20261202_111552"
   },
   "CTEC282": {
-   "status": "dean",
+   "status": "returned",
    "submitted": "2026-11-30",
    "id": "CTEC282_Updated_20261130_154433"
   },
   "CTEC287": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-08",
    "id": "CTEC287_Updated_20261208_083411"
   },
@@ -806,6 +861,11 @@
    "status": "banner",
    "submitted": "2026-12-02",
    "id": "CTEC290_Updated_20261202_111930"
+  },
+  "CTEC295": {
+   "status": "banner",
+   "submitted": "2026-12-09",
+   "id": "CTEC295_Updated_20261209_084059"
   },
   "CTEC299": {
    "status": "banner",
@@ -1911,6 +1971,11 @@
    "status": "dean",
    "submitted": "2026-12-08",
    "id": "TEED140_Retired_20261208_122114"
+  },
+  "TEED142": {
+   "status": "dean",
+   "submitted": "2026-12-09",
+   "id": "TEED142_Updated_20261209_071950"
   },
   "TEED150": {
    "status": "dean",
