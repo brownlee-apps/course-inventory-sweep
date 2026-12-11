@@ -1,6 +1,6 @@
 {
  "source": "Jotform, Course Inventory Sweep Submission form",
- "changed": "2026-12-10T22:19:37Z",
+ "changed": "2026-12-11T11:44:29Z",
  "courses": {
   "ACCT205": {
    "status": "banner",
@@ -792,10 +792,35 @@
    "submitted": "2026-12-09",
    "id": "COMM203_Updated_20261209_164230"
   },
+  "COMM204": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM204_Updated_20261210_173726"
+  },
+  "COMM207": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM207_Updated_20261210_173543"
+  },
+  "COMM209": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM209_Updated_20261210_174134"
+  },
+  "COMM210": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM210_Updated_20261210_174559"
+  },
+  "COMM211": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM211_Updated_20261210_175008"
+  },
   "COMM212": {
-   "status": "banner",
-   "submitted": "2026-12-07",
-   "id": "COMM212_Retired_20261207_135044"
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM212_Updated_20261210_175251"
   },
   "COMM213": {
    "status": "banner",
@@ -803,29 +828,139 @@
    "id": "COMM213_Retired_20261207_135625"
   },
   "COMM215": {
-   "status": "banner",
-   "submitted": "2026-12-07",
-   "id": "COMM215_Confirmed_20261207_154010"
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM215_Updated_20261210_180409"
+  },
+  "COMM216": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM216_Updated_20261210_182437"
+  },
+  "COMM218": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM218_Updated_20261210_181030"
+  },
+  "COMM219": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM219_Updated_20261210_181518"
+  },
+  "COMM220": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM220_Updated_20261210_181919"
+  },
+  "COMM223": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM223_Updated_20261210_182931"
   },
   "COMM225": {
    "status": "banner",
    "submitted": "2026-12-07",
    "id": "COMM225_Updated_20261207_154445"
   },
+  "COMM228": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM228_Updated_20261210_183426"
+  },
   "COMM230": {
    "status": "dean",
-   "submitted": "2026-12-07",
-   "id": "COMM230_Confirmed_20261207_154849"
+   "submitted": "2026-12-10",
+   "id": "COMM230_Updated_20261210_183825"
+  },
+  "COMM236": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM236_Updated_20261210_184040"
+  },
+  "COMM239": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM239_Updated_20261210_184320"
+  },
+  "COMM240": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM240_Updated_20261210_184701"
+  },
+  "COMM246": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM246_Updated_20261210_184926"
+  },
+  "COMM247": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM247_Updated_20261210_185124"
+  },
+  "COMM248": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM248_Updated_20261210_185551"
+  },
+  "COMM251": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM251_Updated_20261210_185749"
+  },
+  "COMM255": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM255_Updated_20261210_190021"
   },
   "COMM256": {
    "status": "dean",
-   "submitted": "2026-12-07",
-   "id": "COMM256_Updated_20261207_155416"
+   "submitted": "2026-12-10",
+   "id": "COMM256_Updated_20261210_190412"
+  },
+  "COMM258": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM258_Updated_20261210_190655"
+  },
+  "COMM259": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM259_Updated_20261210_190925"
+  },
+  "COMM260": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM260_Updated_20261210_191418"
+  },
+  "COMM267": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM267_Updated_20261210_191601"
+  },
+  "COMM270": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM270_Updated_20261210_191843"
+  },
+  "COMM280": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM280_Updated_20261210_192040"
+  },
+  "COMM281": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM281_Updated_20261210_192258"
+  },
+  "COMM282": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "COMM282_Updated_20261210_193017"
   },
   "COMM283": {
    "status": "dean",
-   "submitted": "2026-12-07",
-   "id": "COMM283_Updated_20261207_155825"
+   "submitted": "2026-12-10",
+   "id": "COMM283_Retired_20261210_192835"
   },
   "COMM290": {
    "status": "banner",
@@ -2579,8 +2714,23 @@
   },
   "TEED103": {
    "status": "dean",
-   "submitted": "2026-11-05",
-   "id": "TEED103_Confirmed_20261105_124426"
+   "submitted": "2026-12-10",
+   "id": "TEED103_Confirmed_20261210_184428"
+  },
+  "TEED104": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "TEED104_Confirmed_20261210_181856"
+  },
+  "TEED105": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "TEED105_Confirmed_20261210_183151"
+  },
+  "TEED132": {
+   "status": "dean",
+   "submitted": "2026-12-10",
+   "id": "TEED132_Confirmed_20261210_183852"
   },
   "TEED140": {
    "status": "dean",
