@@ -1,6 +1,6 @@
 {
  "source": "Jotform, Course Inventory Sweep Submission form",
- "changed": "2026-12-11T11:44:29Z",
+ "changed": "2026-12-12T04:32:24Z",
  "courses": {
   "ACCT205": {
    "status": "banner",
@@ -3101,6 +3101,111 @@
    "status": "complete",
    "submitted": "2026-10-30",
    "id": "VTAH218_Retired_20261030_102223"
+  },
+  "WELD100": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD100_Confirmed_20261211_141143"
+  },
+  "WELD101": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD101_Confirmed_20261211_142818"
+  },
+  "WELD102": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD102_Confirmed_20261211_142935"
+  },
+  "WELD104": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD104_Confirmed_20261211_150545"
+  },
+  "WELD106": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD106_Confirmed_20261211_140202"
+  },
+  "WELD108": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD108_Confirmed_20261211_150727"
+  },
+  "WELD110": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD110_Confirmed_20261211_140945"
+  },
+  "WELD112": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD112_Confirmed_20261211_141447"
+  },
+  "WELD114": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD114_Confirmed_20261211_141735"
+  },
+  "WELD116": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD116_Confirmed_20261211_142007"
+  },
+  "WELD118": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD118_Confirmed_20261211_142225"
+  },
+  "WELD120": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD120_Confirmed_20261211_142603"
+  },
+  "WELD122": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD122_Confirmed_20261211_150935"
+  },
+  "WELD124": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD124_Confirmed_20261211_151128"
+  },
+  "WELD126": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD126_Confirmed_20261211_151437"
+  },
+  "WELD128": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD128_Updated_20261211_144309"
+  },
+  "WELD201": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD201_Confirmed_20261211_145149"
+  },
+  "WELD203": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD203_Confirmed_20261211_145742"
+  },
+  "WELD205": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD205_Confirmed_20261211_145951"
+  },
+  "WELD207": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD207_Confirmed_20261211_150124"
+  },
+  "WELD209": {
+   "status": "dean",
+   "submitted": "2026-12-11",
+   "id": "WELD209_Confirmed_20261211_150243"
   },
   "ZLGY201": {
    "status": "dean",
