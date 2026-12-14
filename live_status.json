@@ -1,6 +1,6 @@
 {
  "source": "Jotform, Course Inventory Sweep Submission form",
- "changed": "2026-12-14T17:50:12Z",
+ "changed": "2026-12-14T18:59:53Z",
  "courses": {
   "ACCT205": {
    "status": "banner",
@@ -568,7 +568,7 @@
    "id": "CJUS101_Updated_20261123_111323"
   },
   "CJUS172": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-23",
    "id": "CJUS172_Confirmed_20261123_110549"
   },
@@ -598,12 +598,12 @@
    "id": "CJUS232_Confirmed_20261123_113717"
   },
   "CJUS240": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-23",
    "id": "CJUS240_Confirmed_20261123_113936"
   },
   "CJUS250": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-23",
    "id": "CJUS250_Updated_20261123_114302"
   },
@@ -1808,22 +1808,22 @@
    "id": "ISAF210_Confirmed_20261208_104357"
   },
   "LSEC101": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-14",
    "id": "LSEC101_Retired_20261214_103116"
   },
   "LSEC150": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-14",
    "id": "LSEC150_Retired_20261214_103237"
   },
   "LSEC201": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-14",
    "id": "LSEC201_Retired_20261214_103334"
   },
   "LSEC250": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-14",
    "id": "LSEC250_Retired_20261214_103408"
   },
@@ -2058,7 +2058,7 @@
    "id": "MUSC148_Retired_20261209_123452"
   },
   "MUSC226": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-14",
    "id": "MUSC226_Retired_20261214_103805"
   },
@@ -2078,7 +2078,7 @@
    "id": "MUSC290_Retired_20261214_103855"
   },
   "MUSC294": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-14",
    "id": "MUSC294_Retired_20261214_103938"
   },
@@ -3098,32 +3098,32 @@
    "id": "THTR220_Updated_20261120_142014"
   },
   "THTR221": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR221_Confirmed_20261120_142736"
   },
   "THTR232": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR232_Updated_20261120_143512"
   },
   "THTR255": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR255_Confirmed_20261120_143901"
   },
   "THTR256": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR256_Confirmed_20261120_144716"
   },
   "THTR257": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR257_Confirmed_20261120_145009"
   },
   "THTR260": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR260_Confirmed_20261120_145317"
   },
