@@ -1,6 +1,6 @@
 {
  "source": "Jotform, Course Inventory Sweep Submission form",
- "changed": "2026-12-14T18:59:53Z",
+ "changed": "2026-12-14T20:19:44Z",
  "courses": {
   "ACCT205": {
    "status": "banner",
@@ -1498,12 +1498,12 @@
    "id": "ENGR299_Confirmed_20261210_151030"
   },
   "FREN101": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-13",
    "id": "FREN101_Retired_20261113_093813"
   },
   "FREN102": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-13",
    "id": "FREN102_Retired_20261113_094226"
   },
@@ -1978,7 +1978,7 @@
    "id": "MUSC101_Updated_20261207_153239"
   },
   "MUSC102": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-13",
    "id": "MUSC102_Retired_20261113_103720"
   },
@@ -2008,7 +2008,7 @@
    "id": "MUSC110_Updated_20261202_085859"
   },
   "MUSC111": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-13",
    "id": "MUSC111_Retired_20261113_101858"
   },
@@ -2028,7 +2028,7 @@
    "id": "MUSC120_Updated_20261209_120350"
   },
   "MUSC121": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-13",
    "id": "MUSC121_Retired_20261113_104522"
   },
@@ -2688,7 +2688,7 @@
    "id": "SPCH115_Updated_20261113_092939"
   },
   "SPCH233": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-13",
    "id": "SPCH233_Retired_20261113_094254"
   },
@@ -3073,27 +3073,27 @@
    "id": "THTR212_Confirmed_20261120_133751"
   },
   "THTR213": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR213_Retired_20261120_134258"
   },
   "THTR214": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR214_Confirmed_20261120_135942"
   },
   "THTR215": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR215_Confirmed_20261120_135520"
   },
   "THTR216": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR216_Retired_20261120_141250"
   },
   "THTR220": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR220_Updated_20261120_142014"
   },
