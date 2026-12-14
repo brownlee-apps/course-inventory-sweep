@@ -1,6 +1,6 @@
 {
  "source": "Jotform, Course Inventory Sweep Submission form",
- "changed": "2026-12-12T04:32:24Z",
+ "changed": "2026-12-14T17:50:12Z",
  "courses": {
   "ACCT205": {
    "status": "banner",
@@ -1372,10 +1372,20 @@
    "submitted": "2026-11-24",
    "id": "CULA235_Updated_20261124_160656"
   },
+  "EDUC101": {
+   "status": "banner",
+   "submitted": "2026-12-14",
+   "id": "EDUC101_Updated_20261214_111141"
+  },
   "EDUC105": {
    "status": "dean",
    "submitted": "2026-12-10",
    "id": "EDUC105_Updated_20261210_133654"
+  },
+  "EDUC205": {
+   "status": "banner",
+   "submitted": "2026-12-14",
+   "id": "EDUC205_Updated_20261214_113131"
   },
   "ENGL011L": {
    "status": "dean",
@@ -1797,6 +1807,26 @@
    "submitted": "2026-12-08",
    "id": "ISAF210_Confirmed_20261208_104357"
   },
+  "LSEC101": {
+   "status": "dean",
+   "submitted": "2026-12-14",
+   "id": "LSEC101_Retired_20261214_103116"
+  },
+  "LSEC150": {
+   "status": "dean",
+   "submitted": "2026-12-14",
+   "id": "LSEC150_Retired_20261214_103237"
+  },
+  "LSEC201": {
+   "status": "dean",
+   "submitted": "2026-12-14",
+   "id": "LSEC201_Retired_20261214_103334"
+  },
+  "LSEC250": {
+   "status": "dean",
+   "submitted": "2026-12-14",
+   "id": "LSEC250_Retired_20261214_103408"
+  },
   "MATH012L": {
    "status": "dean",
    "submitted": "2026-12-07",
@@ -2027,6 +2057,11 @@
    "submitted": "2026-12-09",
    "id": "MUSC148_Retired_20261209_123452"
   },
+  "MUSC226": {
+   "status": "dean",
+   "submitted": "2026-12-14",
+   "id": "MUSC226_Retired_20261214_103805"
+  },
   "MUSC230": {
    "status": "dean",
    "submitted": "2026-12-10",
@@ -2036,6 +2071,16 @@
    "status": "dean",
    "submitted": "2026-12-10",
    "id": "MUSC231_Updated_20261210_093528"
+  },
+  "MUSC290": {
+   "status": "dean",
+   "submitted": "2026-12-14",
+   "id": "MUSC290_Retired_20261214_103855"
+  },
+  "MUSC294": {
+   "status": "dean",
+   "submitted": "2026-12-14",
+   "id": "MUSC294_Retired_20261214_103938"
   },
   "OCTA200": {
    "status": "dean",
