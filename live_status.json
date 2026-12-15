@@ -1,6 +1,6 @@
 {
  "source": "Jotform, Course Inventory Sweep Submission form",
- "changed": "2026-12-15T13:49:57Z",
+ "changed": "2026-12-15T13:53:47Z",
  "courses": {
   "ACCT205": {
    "status": "banner",
@@ -1121,26 +1121,6 @@
    "status": "banner",
    "submitted": "2026-12-09",
    "id": "CTEC130_Updated_20261209_085013"
-  },
-  "CTEC144": {
-   "status": "banner",
-   "submitted": "2026-12-09",
-   "id": "CTEC144_Confirmed_20261209_112500"
-  },
-  "CTEC145": {
-   "status": "banner",
-   "submitted": "2026-12-09",
-   "id": "CTEC145_Updated_20261209_113451"
-  },
-  "CTEC146": {
-   "status": "banner",
-   "submitted": "2026-12-09",
-   "id": "CTEC146_Confirmed_20261209_113632"
-  },
-  "CTEC147": {
-   "status": "returned",
-   "submitted": "2026-11-30",
-   "id": "CTEC147_Confirmed_20261130_154251"
   },
   "CTEC149": {
    "status": "banner",
