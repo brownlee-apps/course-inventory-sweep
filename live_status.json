@@ -1,6 +1,6 @@
 {
  "source": "Jotform, Course Inventory Sweep Submission form",
- "changed": "2026-12-15T13:53:47Z",
+ "changed": "2026-12-15T14:37:23Z",
  "courses": {
   "ACCT205": {
    "status": "banner",
@@ -2308,7 +2308,7 @@
    "id": "POSC201_Updated_20261111_144140"
   },
   "POSC202": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-11",
    "id": "POSC202_Updated_20261111_144513"
   },
@@ -2353,7 +2353,7 @@
    "id": "PSYC290_Updated_20261113_104409"
   },
   "PSYC299": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-16",
    "id": "PSYC299_Confirmed_20261116_140500"
   },
@@ -2528,7 +2528,7 @@
    "id": "SLGY201_Updated_20261116_140912"
   },
   "SLGY202": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-16",
    "id": "SLGY202_Updated_20261116_141250"
   },
@@ -2998,27 +2998,27 @@
    "id": "THTR114_Retired_20261120_080301"
   },
   "THTR116": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR116_Confirmed_20261120_082438"
   },
   "THTR120": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR120_Confirmed_20261120_083823"
   },
   "THTR131": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR131_Confirmed_20261120_084823"
   },
   "THTR153": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR153_Updated_20261120_105659"
   },
   "THTR154": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR154_Updated_20261120_110709"
   },
@@ -3028,17 +3028,17 @@
    "id": "THTR156_Updated_20261120_124210"
   },
   "THTR157": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR157_Confirmed_20261120_125120"
   },
   "THTR158": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR158_Confirmed_20261120_125912"
   },
   "THTR159": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR159_Updated_20261120_130941"
   },
@@ -3048,7 +3048,7 @@
    "id": "THTR211_Updated_20261120_132325"
   },
   "THTR212": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-11-20",
    "id": "THTR212_Confirmed_20261120_133751"
   },
