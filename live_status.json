@@ -1,6 +1,6 @@
 {
  "source": "Jotform, Course Inventory Sweep Submission form",
- "changed": "2026-12-16T06:56:49Z",
+ "changed": "2026-12-16T17:54:08Z",
  "courses": {
   "ACCT205": {
    "status": "banner",
@@ -263,7 +263,7 @@
    "id": "BADM112_Retired_20261201_212917"
   },
   "BADM113": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-12-09",
    "id": "BADM113_Updated_20261209_111421"
   },
@@ -683,12 +683,12 @@
    "id": "COMM102_Updated_20261207_161324"
   },
   "COMM105": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-12-07",
    "id": "COMM105_Confirmed_20261207_124023"
   },
   "COMM107": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-12-07",
    "id": "COMM107_Updated_20261207_125140"
   },
@@ -1238,7 +1238,7 @@
    "id": "CTEC263_Updated_20261203_141338"
   },
   "CTEC264": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-12-09",
    "id": "CTEC264_Updated_20261209_113632"
   },
@@ -1368,7 +1368,7 @@
    "id": "CULA235_Updated_20261124_160656"
   },
   "EDUC101": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-12-14",
    "id": "EDUC101_Updated_20261214_111141"
   },
@@ -1378,7 +1378,7 @@
    "id": "EDUC105_Updated_20261210_133654"
   },
   "EDUC205": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-12-14",
    "id": "EDUC205_Updated_20261214_113131"
   },
@@ -1808,17 +1808,17 @@
    "id": "LSEC101_Retired_20261214_103116"
   },
   "LSEC150": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-12-14",
    "id": "LSEC150_Retired_20261214_103237"
   },
   "LSEC201": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-12-14",
    "id": "LSEC201_Retired_20261214_103334"
   },
   "LSEC250": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-12-14",
    "id": "LSEC250_Retired_20261214_103408"
   },
@@ -2068,7 +2068,7 @@
    "id": "MUSC231_Updated_20261210_093528"
   },
   "MUSC290": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-14",
    "id": "MUSC290_Retired_20261214_103855"
   },
@@ -2076,6 +2076,46 @@
    "status": "catalog",
    "submitted": "2026-12-14",
    "id": "MUSC294_Retired_20261214_103938"
+  },
+  "NURS200": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS200_Updated_20261216_110536"
+  },
+  "NURS200L": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS200L_Updated_20261216_112116"
+  },
+  "NURS201": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS201_Updated_20261216_112934"
+  },
+  "NURS202": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS202_Updated_20261216_113249"
+  },
+  "NURS203": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS203_Retired_20261216_113521"
+  },
+  "NURS204": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS204_Updated_20261216_114409"
+  },
+  "NURS205": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS205_Updated_20261216_114757"
+  },
+  "NURS210": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS210_Updated_20261216_115302"
   },
   "OCTA200": {
    "status": "dean",
@@ -2958,7 +2998,7 @@
    "id": "TEED220_Confirmed_20261209_175104"
   },
   "TEED230": {
-   "status": "dean",
+   "status": "banner",
    "submitted": "2026-12-15",
    "id": "TEED230_Updated_20261215_154509"
   },
