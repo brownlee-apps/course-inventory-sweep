@@ -1,6 +1,6 @@
 {
  "source": "Jotform, Course Inventory Sweep Submission form",
- "changed": "2026-12-16T17:54:08Z",
+ "changed": "2026-12-16T23:56:48Z",
  "courses": {
   "ACCT205": {
    "status": "banner",
@@ -1058,7 +1058,7 @@
    "id": "CTEC100_Confirmed_20261209_095021"
   },
   "CTEC101": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-12-09",
    "id": "CTEC101_Updated_20261209_105054"
   },
@@ -1073,7 +1073,7 @@
    "id": "CTEC104_Updated_20261209_083949"
   },
   "CTEC107": {
-   "status": "banner",
+   "status": "degreeworks",
    "submitted": "2026-12-09",
    "id": "CTEC107_Confirmed_20261209_111048"
   },
@@ -2117,6 +2117,66 @@
    "submitted": "2026-12-16",
    "id": "NURS210_Updated_20261216_115302"
   },
+  "NURS211": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS211_Updated_20261216_120040"
+  },
+  "NURS212": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS212_Updated_20261216_120238"
+  },
+  "NURS213": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS213_Updated_20261216_120558"
+  },
+  "NURS214": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS214_Updated_20261216_120732"
+  },
+  "NURS220": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS220_Updated_20261216_120857"
+  },
+  "NURS221": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS221_Updated_20261216_121203"
+  },
+  "NURS222": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS222_Updated_20261216_121352"
+  },
+  "NURS223": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS223_Updated_20261216_121547"
+  },
+  "NURS224": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS224_Updated_20261216_121757"
+  },
+  "NURS225": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS225_Updated_20261216_121927"
+  },
+  "NURS226": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS226_Updated_20261216_122203"
+  },
+  "NURS230": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "NURS230_Updated_20261216_122432"
+  },
   "OCTA200": {
    "status": "dean",
    "submitted": "2026-12-08",
@@ -2356,6 +2416,11 @@
    "status": "dean",
    "submitted": "2026-12-09",
    "id": "PHYS212_Updated_20261209_110946"
+  },
+  "PNUR101": {
+   "status": "dean",
+   "submitted": "2026-12-16",
+   "id": "PNUR101_Updated_20261216_122628"
   },
   "POSC201": {
    "status": "banner",
