@@ -1,6 +1,6 @@
 {
  "source": "Jotform, Course Inventory Sweep Submission form",
- "changed": "2026-12-17T11:42:02Z",
+ "changed": "2026-12-17T21:57:40Z",
  "courses": {
   "ACCT205": {
    "status": "banner",
@@ -28,7 +28,7 @@
    "id": "ACCT218_Updated_20261203_030528"
   },
   "ACCT231": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-03",
    "id": "ACCT231_Retired_20261203_030750"
   },
@@ -263,12 +263,12 @@
    "id": "BADM112_Retired_20261201_212917"
   },
   "BADM113": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-09",
    "id": "BADM113_Updated_20261209_111421"
   },
   "BADM115": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-01",
    "id": "BADM115_Retired_20261201_213051"
   },
@@ -683,17 +683,17 @@
    "id": "COMM102_Updated_20261207_161324"
   },
   "COMM105": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-07",
    "id": "COMM105_Confirmed_20261207_124023"
   },
   "COMM107": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-07",
    "id": "COMM107_Updated_20261207_125140"
   },
   "COMM108": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-07",
    "id": "COMM108_Retired_20261207_125506"
   },
@@ -713,7 +713,7 @@
    "id": "COMM120_Updated_20261207_162423"
   },
   "COMM125": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-07",
    "id": "COMM125_Retired_20261207_133613"
   },
@@ -723,7 +723,7 @@
    "id": "COMM130_Updated_20261209_153517"
   },
   "COMM135": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-07",
    "id": "COMM135_Retired_20261207_134243"
   },
@@ -823,7 +823,7 @@
    "id": "COMM212_Retired_20261215_151759"
   },
   "COMM213": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-07",
    "id": "COMM213_Retired_20261207_135625"
   },
@@ -1058,7 +1058,7 @@
    "id": "CTEC100_Confirmed_20261209_095021"
   },
   "CTEC101": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-09",
    "id": "CTEC101_Updated_20261209_105054"
   },
@@ -1073,7 +1073,7 @@
    "id": "CTEC104_Updated_20261209_083949"
   },
   "CTEC107": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-09",
    "id": "CTEC107_Confirmed_20261209_111048"
   },
@@ -1188,7 +1188,7 @@
    "id": "CTEC235_Updated_20261209_084634"
   },
   "CTEC240": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-09",
    "id": "CTEC240_Updated_20261209_114649"
   },
@@ -1238,7 +1238,7 @@
    "id": "CTEC263_Updated_20261203_141338"
   },
   "CTEC264": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-09",
    "id": "CTEC264_Updated_20261209_113632"
   },
@@ -1248,12 +1248,12 @@
    "id": "CTEC270_Updated_20261209_085126"
   },
   "CTEC272": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-09",
    "id": "CTEC272_Updated_20261209_121443"
   },
   "CTEC274": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-09",
    "id": "CTEC274_Updated_20261209_115049"
   },
@@ -1263,7 +1263,7 @@
    "id": "CTEC279_Updated_20261202_111552"
   },
   "CTEC282": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-09",
    "id": "CTEC282_Updated_20261209_115659"
   },
@@ -1283,7 +1283,7 @@
    "id": "CTEC295_Updated_20261209_084059"
   },
   "CTEC297": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-09",
    "id": "CTEC297_Retired_20261209_132650"
   },
@@ -1368,7 +1368,7 @@
    "id": "CULA235_Updated_20261124_160656"
   },
   "EDUC101": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-14",
    "id": "EDUC101_Updated_20261214_111141"
   },
@@ -1378,7 +1378,7 @@
    "id": "EDUC105_Updated_20261210_133654"
   },
   "EDUC205": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-14",
    "id": "EDUC205_Updated_20261214_113131"
   },
@@ -1808,17 +1808,17 @@
    "id": "LSEC101_Retired_20261214_103116"
   },
   "LSEC150": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-14",
    "id": "LSEC150_Retired_20261214_103237"
   },
   "LSEC201": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-14",
    "id": "LSEC201_Retired_20261214_103334"
   },
   "LSEC250": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-14",
    "id": "LSEC250_Retired_20261214_103408"
   },
@@ -1983,7 +1983,7 @@
    "id": "MUSC106_Retired_20261209_162730"
   },
   "MUSC107": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-07",
    "id": "MUSC107_Retired_20261207_154010"
   },
@@ -1993,7 +1993,7 @@
    "id": "MUSC108_Retired_20261209_162901"
   },
   "MUSC109": {
-   "status": "degreeworks",
+   "status": "catalog",
    "submitted": "2026-12-07",
    "id": "MUSC109_Retired_20261207_154433"
   },
