@@ -1,6 +1,6 @@
 {
  "source": "Jotform, Course Inventory Sweep Submission form",
- "changed": "2026-12-16T23:56:48Z",
+ "changed": "2026-12-17T11:42:02Z",
  "courses": {
   "ACCT205": {
    "status": "banner",
@@ -1803,7 +1803,7 @@
    "id": "ISAF210_Confirmed_20261208_104357"
   },
   "LSEC101": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-12-14",
    "id": "LSEC101_Retired_20261214_103116"
   },
@@ -2053,7 +2053,7 @@
    "id": "MUSC148_Retired_20261209_123452"
   },
   "MUSC226": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-12-14",
    "id": "MUSC226_Retired_20261214_103805"
   },
@@ -2073,7 +2073,7 @@
    "id": "MUSC290_Retired_20261214_103855"
   },
   "MUSC294": {
-   "status": "catalog",
+   "status": "complete",
    "submitted": "2026-12-14",
    "id": "MUSC294_Retired_20261214_103938"
   },
